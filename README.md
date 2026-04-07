@@ -20,7 +20,7 @@ This is my personal portfolio website built to showcase my skills, projects, and
 
 
 ## 🛠️ Tech Stack
-**Frontend:** HTML, CSS, Bootstrap
+**Frontend:** HTML, CSS, JavaScript
 
 
 
