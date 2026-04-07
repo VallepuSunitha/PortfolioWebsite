@@ -35,5 +35,5 @@ portfoliowebsite/
 
 ├── Script.js
 
-## Author
+## 👩‍💻Author
 Sunitha Vallepu
