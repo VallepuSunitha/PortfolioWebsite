@@ -5,7 +5,7 @@ This is my personal portfolio website built to showcase my skills, projects, and
 
 ## 🚀 Live Demo
 
-🔗 *Add your deployed link here (after deployment)*
+🔗 http://sunithaportfolio.netlify.app
 
 
 
